@@ -46,6 +46,8 @@ currTwo = 0
 
 generateRandom()
 
+print("Go")
+
 while True:
     currOne = not button_one.value
     currTwo = not button_two.value
